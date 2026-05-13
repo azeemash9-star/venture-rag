@@ -1,0 +1,14 @@
+{
+  "parse": {
+    "title": "Llama (language model)",
+    "displaytitle": "Llama (language model)",
+    "pageid": 73224007,
+    "text": "<div class=\"mw-parser-output\"><p><b>Llama</b> (<span class=\"reference\"><a>[1]</a></span> formerly stylized as <b>LLaMA</b>) is a family of <a href=\"/wiki/Large_language_model\">large language models</a> released by Meta AI starting in February 2023. The latest version is Llama 3.</p><p>The model was trained on a corpus of trillions of tokens and was made available to researchers under a non-commercial license<sup class=\"reference\"><a>[2]</a></sup>.</p><h2><span class=\"mw-headline\">Architecture</span><span class=\"mw-editsection\">[<a href=\"/edit\">edit</a>]</span></h2><p>Llama uses the transformer architecture with several modifications. It uses RMSNorm normalization, SwiGLU activation function, and rotary positional embeddings.</p><p>The architecture is similar to GPT-3 but with key improvements that enable better performance at smaller scales.</p><h2><span class=\"mw-headline\">Training</span></h2><p>Llama models were trained on publicly available data sources. Training data included web pages, books, and code repositories. The training corpus comprised roughly 1.4 trillion tokens for the largest variant.</p><h2><span class=\"mw-headline\">Releases</span></h2><p>Llama 1 was released in February 2023 with model sizes from 7 billion to 65 billion parameters. Llama 2 followed in July 2023 with a commercial license. Llama 3 was released in 2024 with sizes up to 70 billion parameters and notable quality improvements.</p><h2><span class=\"mw-headline\">References</span></h2><ol class=\"references\"><li><a href=\"https://example.com/ref1\" class=\"external\">ref1</a></li><li><a href=\"https://example.com/ref2\" class=\"external\">ref2</a></li></ol></div>",
+    "sections": [
+      {"toclevel": 1, "level": "2", "line": "Architecture", "number": "1", "index": "1", "anchor": "Architecture"},
+      {"toclevel": 1, "level": "2", "line": "Training", "number": "2", "index": "2", "anchor": "Training"},
+      {"toclevel": 1, "level": "2", "line": "Releases", "number": "3", "index": "3", "anchor": "Releases"},
+      {"toclevel": 1, "level": "2", "line": "References", "number": "4", "index": "4", "anchor": "References"}
+    ]
+  }
+}
