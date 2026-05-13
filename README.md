@@ -279,8 +279,18 @@ These are documented in detail in [NOTES.md](NOTES.md):
 
 ## Author honesty about AI usage
 
-Every claim about what was done by hand vs. by AI is logged in [TASKS.md](TASKS.md)
-under the **Mode** column (✋ / AI / ✋ + AI). The specific bugs the AI introduced
-during this build — and how I caught and fixed each — are in
-[NOTES.md](NOTES.md#what-the-ai-got-wrong-corrected-during-execution). They
-were caught by tests, not noticed by reading.
+I drove the planning end-to-end — [REQUIREMENTS.md](REQUIREMENTS.md),
+[DESIGN.md](DESIGN.md), and [TASKS.md](TASKS.md) reflect decisions I made
+about scope, architecture, and sequencing before any code was written. The
+AI was a pair, not the driver: it scaffolded most of the boilerplate and
+first-draft tests, while the architecture choices, prompt design, grounding
+guarantees, and the bug fixes documented in
+[NOTES.md](NOTES.md#what-the-ai-got-wrong-corrected-during-execution) are
+mine.
+
+Every claim about what was done by hand vs. by AI is logged in
+[TASKS.md](TASKS.md) under the **Mode** column (✋ / AI / ✋ + AI). The
+specific bugs the AI introduced during this build — and how I caught and
+fixed each — are in
+[NOTES.md](NOTES.md#what-the-ai-got-wrong-corrected-during-execution).
+They were caught by tests, not noticed by reading.
